@@ -1,0 +1,58 @@
+name: safepass
+description: "SafePass - Recogidas seguras en la escuela. App movil para padres y maestros."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  provider: ^6.1.2
+
+  # Routing
+  go_router: ^14.2.7
+
+  # HTTP / API
+  http: ^1.2.2
+  dio: ^5.7.0
+
+  # Storage / Persistence
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.2
+
+  # QR
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.2.3
+
+  # Typography (Google Fonts - Inter)
+  google_fonts: ^6.2.1
+
+  # Form / Inputs
+  intl: ^0.19.0
+
+  # Unicode-safe character iteration (initials)
+  characters: ^1.4.0
+
+  # Image picker (profile photos)
+  image_picker: ^1.1.2
+
+  # URL launcher (phone calls, WhatsApp, etc.)
+  url_launcher: ^6.3.1
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
